@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunday School Parent Note - May 24, 2026</title>
+    <!-- html2pdf library for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        /* Mobile-first, clean aesthetic CSS */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f8f5; /* Soft, earthy tint */
+            color: #2d3436;
+            line-height: 1.6;
+            margin: 0;
+            padding: 15px;
+        }
+        .wrapper {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        /* Download Button at the top */
+        .top-bar {
+            margin-bottom: 20px;
+        }
+        .download-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            background-color: #27ae60; /* Vibrant Vine Green */
+            color: #ffffff;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: background-color 0.2s;
+        }
+        .download-btn:hover {
+            background-color: #219653;
+        }
+        .download-icon {
+            font-size: 1.2em;
+            margin-right: 8px;
+        }
+        /* Main Content Container */
+        .content-container {
+            background-color: #ffffff;
+            padding: 30px 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1, h2, h3 {
+            color: #2d3436;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        .header-title {
+            text-align: center;
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: #27ae60;
+        }
+        .date {
+            text-align: center;
+            font-weight: bold;
+            color: #636e72;
+            margin-bottom: 25px;
+        }
+        .hero-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin-bottom: 12px;
+            padding-left: 5px;
+        }
+        .memory-verse {
+            background-color: #f9fbf9;
+            padding: 15px;
+            border-left: 4px solid #27ae60;
+            border-radius: 4px;
+            margin: 15px 0;
+            font-style: italic;
+            font-size: 1.05em;
+        }
+        .recap-box {
+            background-color: #fdfdfd;
+            border: 2px dashed #b2bec3;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+            font-size: 0.9em;
+        }
+        .recap-box h3 {
+            margin-top: 0;
+            color: #2d3436;
+            font-size: 1.1em;
+            text-align: center;
+        }
+        .recap-box ul li {
+            margin-bottom: 10px;
+            border-bottom: 1px solid #f1f2f6;
+            padding-bottom: 5px;
+        }
+        .recap-box ul li:last-child {
+            border-bottom: none;
+        }
+        .contact-info a {
+            color: #27ae60;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #dfe6e9;
+            margin: 25px 0;
+        }
+        .sign-off {
+            text-align: center;
+            margin-top: 30px;
+        }
+        .footer-verse {
+            text-align: center;
+            font-weight: bold;
+            color: #27ae60;
+            margin-top: 20px;
+            background-color: #eafaf1;
+            padding: 15px;
+            border-radius: 8px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <!-- Download Button Container -->
+    <div class="top-bar">
+        <button class="download-btn" onclick="generatePDF()">
+            <span class="download-icon">📥</span> Download Parent Note
+        </button>
+    </div>
+
+    <!-- The Note Content to be converted to PDF -->
+    <div id="note-content" class="content-container">
+        <h2 class="header-title">🌟 SUNDAY SCHOOL PARENT NOTE 🌟</h2>
+        <p class="date">📅 May 24th, 2026</p>
+
+        <p>💌 <strong>Dear Parents and Guardians,</strong></p>
+        <p>Thank you for trusting us with your children each Sunday. This week we continued our journey through the “I AM” statements of Jesus in the Gospel of John. Today, we learned a beautiful lesson about how we grow spiritually.</p>
+
+        <hr>
+
+        <h3>✝️ TODAY'S LESSON: Jesus Is the True Vine</h3>
+        <p>📖 <strong>John 15:1–8</strong></p>
+
+        <!-- Image with crossorigin to allow PDF export without throwing CORS errors -->
+        <img src="https://as1.ftcdn.net/v2/jpg/18/36/61/24/1000_F_1836612410_q3CLVGyoPOWYtRHrR7CTCoMlE7qnF20W.jpg" alt="Jesus is the True Vine" class="hero-image" crossorigin="anonymous">
+
+        <h3>🌿 What We Learned Today</h3>
+        <ul>
+            <li>• Jesus is the vine; we are the branches.</li>
+            <li>• A branch can only grow and make fruit if it stays on the vine.</li>
+            <li>• When we stay close to Jesus – by praying, reading the Bible, and obeying – He grows beautiful fruit in our lives: love, joy, peace, patience, kindness, and more.</li>
+            <li>• Without Jesus, we can’t do anything that pleases God. But connected to Him, we can!</li>
+            <li>• Jesus died and rose so we could be joined to Him forever. Through faith, we become living branches.</li>
+        </ul>
+
+        <h3>📜 Memory Verse (Simplified)</h3>
+        <div class="memory-verse">
+            “Jesus said, ‘I am the vine; you are the branches. If you remain in me, you will bear much fruit.’”<br>
+            <strong>— John 15:5</strong>
+        </div>
+
+        <hr>
+
+        <h3>💬 Ask Your Child</h3>
+        <ul>
+            <li>🔹 "What happens to a branch if it gets broken off the tree?" <em>(It dries up!)</em></li>
+            <li>🔹 "Who is the True Vine?" <em>(Jesus!)</em></li>
+            <li>🔹 "Who are the branches?" <em>(We are!)</em></li>
+            <li>🔹 "What kind of 'fruit' does Jesus grow in our hearts?" <em>(Love, joy, peace, kindness)</em>.</li>
+        </ul>
+
+        <h3>🏠 Family Worship Idea</h3>
+        <p>Show your child a houseplant, a tree, or even some fruit at home. Talk about how that plant needs water and roots to stay alive. Read <strong>John 15:5</strong> together.</p>
+        <p><strong>Pray:</strong> “Dear Jesus, thank You for being the True Vine. Help our family remain in You every day so that we can grow and bear good fruit. Amen.”</p>
+
+        <hr>
+
+        <h3>📞 Contact Information</h3>
+        <p>If you have any questions, prayer requests, or just want to share how your child is doing such as a birthday or care need, please feel free to reach out!</p>
+        <p>✉️ <strong>Teacher's Email:</strong> <a href="mailto:lewismgichuki@gmail.com">lewismgichuki@gmail.com</a></p>
+        
+        <div class="sign-off">
+            <p>Blessings to your family this week!</p>
+            <p><strong>Teachers Esther & Lewis</strong><br>Uzima Class</p>
+        </div>
+
+        <!-- Next Week Series Review Box -->
+        <div class="recap-box">
+            <h3>✨ Next week - We'll review all seven “I AM” statements</h3>
+            <ul>
+                <li>🍞 <strong>I am the Bread of Life</strong> — Jesus satisfies our hungry hearts. <em>(John 6:35)</em></li>
+                <li>💡 <strong>I am the Light of the World</strong> — Jesus shows us God’s truth and chases away darkness. <em>(John 8:12)</em></li>
+                <li>🚪 <strong>I am the Door of the Sheep</strong> — Jesus keeps us safe and brings us into God’s family. <em>(John 10:9)</em></li>
+                <li>🐑 <strong>I am the Good Shepherd</strong> — Jesus knows us, leads us, and gave His life for us. <em>(John 10:11)</em></li>
+                <li>🌿 <strong>I am the Resurrection and the Life</strong> — Jesus has power over death and gives eternal life. <em>(John 11:25–26)</em></li>
+                <li>🛤️ <strong>I am the Way, the Truth, and the Life</strong> — Jesus is the only way to God. <em>(John 14:6)</em></li>
+                <li>🍇 <strong>I am the True Vine</strong> — Jesus helps us grow and bear good fruit. <em>(John 15:5)</em></li>
+            </ul>
+        </div>
+
+        <div class="footer-verse">
+            🍇 "I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing." <br>— John 15:5 🍇
+        </div>
+    </div>
+</div>
+
+<script>
+    function generatePDF() {
+        const element = document.getElementById('note-content');
+        
+        // Configuration for the PDF generator
+        const opt = {
+            margin:       0.3,
+            filename:     'Uzima_Parent_Note_May_24.pdf',
+            image:        { type: 'jpeg', quality: 0.98 },
+            html2canvas:  { scale: 2, useCORS: true }, // Crucial for external image rendering
+            jsPDF:        { unit: 'in', format: 'letter', orientation: 'portrait' }
+        };
+
+        // Generate and trigger download
+        html2pdf().set(opt).from(element).save();
+    }
+</script>
+
+</body>
+</html>
